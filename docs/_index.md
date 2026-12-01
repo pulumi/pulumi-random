@@ -254,7 +254,7 @@ resource "aws_ec2_instance" "server" {
   tags = {
     "Name" ="web-server ${random_random_id.server.hex}"
   }
-  ami = random_random_id.server.keepers.amiId
+  ami = random_random_id.server.keepers["amiId"]
 }
 ```
 
