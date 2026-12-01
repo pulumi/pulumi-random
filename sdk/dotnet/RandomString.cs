@@ -89,6 +89,7 @@ namespace Pulumi.Random
         /// Include numeric characters in the result. Default value is `True`. If `Number`, `Upper`, `Lower`, and `Special` are all configured, at least one of them must be set to `True`. **NOTE**: This is deprecated, use `Numeric` instead.
         /// </summary>
         [Output("number")]
+        [Obsolete(@"**NOTE**: This is deprecated, use `Numeric` instead.")]
         public Output<bool> Number { get; private set; } = null!;
 
         /// <summary>
@@ -219,6 +220,7 @@ namespace Pulumi.Random
         /// Include numeric characters in the result. Default value is `True`. If `Number`, `Upper`, `Lower`, and `Special` are all configured, at least one of them must be set to `True`. **NOTE**: This is deprecated, use `Numeric` instead.
         /// </summary>
         [Input("number")]
+        [Obsolete(@"**NOTE**: This is deprecated, use `Numeric` instead.")]
         public Input<bool>? Number { get; set; }
 
         /// <summary>
@@ -305,6 +307,7 @@ namespace Pulumi.Random
         /// Include numeric characters in the result. Default value is `True`. If `Number`, `Upper`, `Lower`, and `Special` are all configured, at least one of them must be set to `True`. **NOTE**: This is deprecated, use `Numeric` instead.
         /// </summary>
         [Input("number")]
+        [Obsolete(@"**NOTE**: This is deprecated, use `Numeric` instead.")]
         public Input<bool>? Number { get; set; }
 
         /// <summary>
